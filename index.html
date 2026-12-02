@@ -544,6 +544,13 @@
   .card img { width: auto; max-width: min(100%, 386px); aspect-ratio: auto; object-fit: contain; }
   .medal img { aspect-ratio: 4 / 3; object-fit: cover; max-width: 46rem; }
   .clip { margin-left: auto; margin-right: auto; max-width: min(100%, 22rem); }
+  .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem); gap: 2.5rem; align-items: start; margin-top: 2.2rem; }
+  .pair figure { margin: 0; }
+  .pair .clip { margin: 0; max-width: none; }
+  @media (max-width: 860px) {
+    .pair { grid-template-columns: minmax(0, 1fr); }
+    .pair .clip { margin: 0 auto; max-width: min(100%, 22rem); }
+  }
   .clip video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--night); border: 6px solid var(--paper); border-radius: 2px; box-shadow: 0 18px 50px rgba(8, 22, 16, 0.22); }
 
   figcaption {
@@ -1129,6 +1136,7 @@
         </dl>
       </aside>
     </div>
+    <div class="pair">
     <figure class="wide">
       <img src="images/oyapock.jpg" alt="Evocation of the Oyapock: still dark water, rainforest, mist, an empty canoe." loading="lazy"
         data-alt-en="Evocation of the Oyapock: still dark water, rainforest, mist, an empty canoe."
@@ -1149,6 +1157,7 @@
       <figcaption class="kr">Yon evokasyon animasyon, pa yon foto vre. I ka desann kay-la nan solèy kouché, alé kote lané Matinik fanmi-an sonje.</figcaption>
       <figcaption class="de">Eine animierte Evokation, kein Archivmaterial. Er geht am Abend den Steg entlang, zu den Jahren auf Martinique, an die sich die Familie erinnert.</figcaption>
     </figure>
+    </div>
   </section>
 
   <section class="chapter" id="the-war">
